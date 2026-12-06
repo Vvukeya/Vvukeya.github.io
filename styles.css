@@ -5,3 +5,17 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{@page{margin:13mm}*{color:#111!important;background:transparent!important;box-shadow:none!important;text-shadow:none!important}body{font-size:11pt}.wrap{width:100%;max-width:none}.header,footer,.actions,.portrait,.skip{display:none!important}main{padding:0}.hero{display:block;padding:0 0 12px;min-height:0;border:0}.hero h1{font:700 33pt/1.1 var(--serif);letter-spacing:-.03em;margin:0 0 5px}.hero h1 br{display:none}.hero h1 span::before{content:' '}.eyebrow{display:none}.intro{max-width:none;margin:0}.panel,.section{border:0;border-bottom:1px solid #ccc;border-radius:0;padding:10px 0;margin:0}.split{display:grid;grid-template-columns:25% 1fr;gap:12px}.section-label{font-size:9pt}.serif{font-size:17pt}.entries{gap:8px}.entries h3{font-size:12pt}.split p{font-size:10pt}.tags{margin-top:5px;gap:3px}.tags li{font-size:9pt;padding:1px 5px}.contact-links a,.text-link{text-decoration:underline}.contact-links a::after{content:' (' attr(href) ')';font-size:8pt;overflow-wrap:anywhere}.contact-links{display:block}.contact-links a{display:block}.entries article,.hero,.about,.contact{break-inside:avoid}.section-label,h3{break-after:avoid}}
 .portrait img{object-position:50% 27%}
+
+/* Full-width responsive portfolio layout */
+.entries article .text-link{display:inline-block;margin-top:8px}.entries .repo-note{font-size:12px;color:var(--subtle);margin-top:4px}.contact-links a{overflow-wrap:anywhere;max-width:100%}
+@media screen and (min-width:751px){
+.wrap{width:calc(100% - clamp(40px,6vw,120px));max-width:none}
+.nav{min-height:72px}.brand{font-size:16px}.monogram{width:38px;height:38px;font-size:14px}.nav-links{font-size:14px;gap:clamp(14px,2vw,32px);flex-wrap:wrap}
+main{padding-block:30px 30px}.hero{min-height:clamp(490px,55vh,760px);padding:clamp(36px,5vw,90px);gap:clamp(32px,5vw,100px);grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+h1{font-size:clamp(92px,10vw,170px)}.eyebrow{font-size:13px}.role{font-size:19px}.intro{max-width:62ch;font-size:17px}.btn{font-size:15px;padding:12px 24px;min-height:46px}
+.portrait{max-width:clamp(320px,30vw,560px)}.portrait-frame{aspect-ratio: .85}.portrait figcaption{font-size:13px}
+.split{grid-template-columns:minmax(160px,1fr) minmax(0,3fr);gap:clamp(28px,4vw,80px)}.about,.contact{padding:clamp(30px,4vw,72px)}.section{padding:clamp(32px,3vw,60px) clamp(15px,2vw,36px)}
+.section-label{font-size:13px}.serif{font-size:clamp(32px,3vw,48px)}.split p{font-size:17px;line-height:1.7;max-width:85ch}.entries{gap:25px}.entries h3{font-size:20px}.entries .meta{font-size:13px}.entries .tech,.entries .repo-note,.text-link{font-size:14px}.tags li{font-size:13px;padding:6px 12px}.contact-links{font-size:16px}.footer{font-size:13px}
+}
+@media screen and (min-width:751px) and (max-width:1050px){.nav-links{gap:10px;font-size:12px}.hero{padding:35px;gap:25px}.hero h1{font-size:clamp(76px,10vw,105px)}.portrait{max-width:100%}.role{font-size:16px}.split{grid-template-columns:minmax(125px,1fr) minmax(0,3fr)}}
+@media screen and (max-width:750px){.wrap{width:calc(100% - 28px)}.split p{font-size:15px}.entries h3{font-size:17px}.contact-links{gap:12px}}
